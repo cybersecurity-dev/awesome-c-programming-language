@@ -1,51 +1,9 @@
 <div align="center">
     <p align="center">
         <a href="https://wikipedia.org/wiki/C_standard">
-          <img width="10%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/C_logo.svg" />
+          <img width="7%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/C_logo.svg" />
         </a>
     </p>
-
-```mermaid
-flowchart LR
-
-subgraph Build["Build Process"]
-A[Source .c]
---> B[Preprocessor]
---> C[Compiler]
---> D[Assembler]
---> E[Object .o]
---> F[Linker]
---> G[Executable]
-end
-
-subgraph Runtime["Execution Process"]
-G --> H[Loader]
---> I[Memory]
---> J[CPU Execution]
-end
-
-style A fill:#3498db,color:#fff
-style C fill:#2ecc71,color:#fff
-style F fill:#f39c12,color:#fff
-style J fill:#e74c3c,color:#fff
-
-```
-
-# **`Awesome`** [C](https://wikipedia.org/wiki/ANSI_C) Programming [Language](https://wikipedia.org/wiki/C_(programming_language)) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[**`ANSI C`**](https://wikipedia.org/wiki/ANSI_C) | [**`C99`**](https://wikipedia.org/wiki/C99) | [**`C11`**](https://wikipedia.org/wiki/C11_(C_standard_revision)) | [**`C17`**](https://wikipedia.org/wiki/C17_(C_standard_revision)) | [**`C23`**](https://wikipedia.org/wiki/C23_(C_standard_revision))
-</div>
-
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/playlist?list=PL9V4Zu3RroiV8oriwlPA6uUzB_SB0GzxY&si=aZ40OWv_hIcQA1U2)
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/cprogramming/new/)
-
-<p align="center">
-    <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
-    &nbsp;
-    <a href="https://www.youtube.com/@CyberThreatDefense"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
-    &nbsp;
-    <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
-    <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
-</p>
 
 ```mermaid
 mindmap
@@ -102,6 +60,69 @@ mindmap
       Preprocessor
       Compiler Internals
 ```
+
+# **`Awesome`** [C](https://wikipedia.org/wiki/ANSI_C) Programming [Language](https://wikipedia.org/wiki/C_(programming_language)) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[**`ANSI C`**](https://wikipedia.org/wiki/ANSI_C) | [**`C99`**](https://wikipedia.org/wiki/C99) | [**`C11`**](https://wikipedia.org/wiki/C11_(C_standard_revision)) | [**`C17`**](https://wikipedia.org/wiki/C17_(C_standard_revision)) | [**`C23`**](https://wikipedia.org/wiki/C23_(C_standard_revision))
+</div>
+
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/playlist?list=PL9V4Zu3RroiV8oriwlPA6uUzB_SB0GzxY&si=aZ40OWv_hIcQA1U2)
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/cprogramming/new/)
+
+<p align="center">
+    <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
+    &nbsp;
+    <a href="https://www.youtube.com/@CyberThreatDefense"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
+    &nbsp;
+    <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
+    <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
+</p>
+
+```mermaid
+timeline
+    title Evolution of the C Programming Language
+
+    1967 : BCPL
+         : Predecessor of B and C
+
+    1969 : B
+         : Developed for early UNIX
+
+    1972 : C created
+         : Dennis Ritchie
+         : Bell Labs
+
+    1973 : UNIX rewritten in C
+         : Portability demonstrated
+
+    1978 : K&R C
+         : First major C reference book
+
+    1989 : C89
+         : First ANSI standard
+
+    1990 : C90
+         : First ISO standard
+
+    1995 : C95
+         : Internationalization updates
+
+    1999 : C99
+         : Inline functions
+         : Designated initializers
+         : Variable-length arrays
+
+    2011 : C11
+         : Threads and atomics
+         : Improved Unicode support
+
+    2018 : C17
+         : Corrections and clarifications
+
+    2024 : C23
+         : nullptr and typeof
+         : Modern syntax and library improvements
+```
+
 ## 📖 Contents
 - [Pointers](#pointers)
 - [Dynamic Memory Management](#dynamic-memory-management)
@@ -115,6 +136,32 @@ mindmap
 - [My Other Awesome Lists](#my-other-awesome-lists)
 - [Contributing](#contributing)
 - [Contributors](#contributors)
+
+```mermaid
+flowchart LR
+
+subgraph Build["Build Process"]
+A[Source .c]
+--> B[Preprocessor]
+--> C[Compiler]
+--> D[Assembler]
+--> E[Object .o]
+--> F[Linker]
+--> G[Executable]
+end
+
+subgraph Runtime["Execution Process"]
+G --> H[Loader]
+--> I[Memory]
+--> J[CPU Execution]
+end
+
+style A fill:#3498db,color:#fff
+style C fill:#2ecc71,color:#fff
+style F fill:#f39c12,color:#fff
+style J fill:#e74c3c,color:#fff
+
+```
 
 ## Declarations & Definitions
 * **`Function Declarations`**: A function can be declared several times in a program, but `all declarations` for a given function must be compatible;
